@@ -244,7 +244,7 @@ Requirements Alignment 是互补工具。按实际工作选择需要的流程深
 
 ## 快速开始
 
-下载仓库或 [v0.1.0 Release](https://github.com/jiezeng2004-design/requirements-alignment/releases/tag/v0.1.0) 中的 `requirements-alignment-v0.1.0.zip`，解压后在 Windows PowerShell 中运行：
+下载仓库或 [v0.1.0 Release](https://github.com/yistar04/requirements-alignment/releases/tag/v0.1.0) 中的 `requirements-alignment-v0.1.0.zip`，解压后在 Windows PowerShell 中运行：
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\install.ps1"

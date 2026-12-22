@@ -68,7 +68,7 @@ The prompt did not explicitly invoke `$requirements-alignment`; Auto Mode activa
 
 Current release: **v0.1.0**.
 
-Download the repository or `requirements-alignment-v0.1.0.zip` from the [v0.1.0 Release](https://github.com/jiezeng2004-design/requirements-alignment/releases/tag/v0.1.0), extract it, and run in Windows PowerShell:
+Download the repository or `requirements-alignment-v0.1.0.zip` from the [v0.1.0 Release](https://github.com/yistar04/requirements-alignment/releases/tag/v0.1.0), extract it, and run in Windows PowerShell:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\install.ps1"
